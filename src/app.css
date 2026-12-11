@@ -1,0 +1,34 @@
+@import "weapp-tailwindcss";
+@import "@open-dy/vibecoding-sdk-taro/ui/tailwind.css";
+
+.blueprint-theme {
+  --primary: #38e8ff;
+  --color-primary: #38e8ff;
+  --primary-foreground: #061423;
+  --color-primary-foreground: #061423;
+  --muted: rgba(56, 232, 255, 0.22);
+  --color-muted: rgba(56, 232, 255, 0.22);
+  --ring: #ffb347;
+  --color-ring: #ffb347;
+}
+
+.blueprint-stage-bg {
+  background-color: #071628;
+  background-image:
+    radial-gradient(circle at 50% 52%, rgba(56, 232, 255, 0.16), rgba(7, 22, 40, 0) 70%),
+    linear-gradient(rgba(56, 232, 255, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(56, 232, 255, 0.055) 1px, transparent 1px);
+  background-size: 100% 100%, 22px 22px, 22px 22px;
+}
+
+.exploded-sprite-transition {
+  transition:
+    transform 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.36s ease-out;
+  transform-origin: center center;
+}
+
+.exploded-sprite-scrubbing {
+  transition: transform 0.08s linear, opacity 0.08s linear;
+  transform-origin: center center;
+}

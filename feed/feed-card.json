@@ -1,0 +1,27 @@
+
+{
+  "AppID": "ttc76db1d0591d9ea601",
+  "CardAppID": "tt276451d9b9147ead22",
+  "PlanName": "万物拆解博物馆 - 交互蓝图拆解投放计划",
+  "TemplateType": 5,
+  "TemplateStyleType": 6,
+  "DataFetchMode": "dynamic",
+  "CardBackgroundUrl": "https://lf-aihub.douyinpic.com/obj/developer/card_7716815992799349504_ext/9a2ac5cce456.png",
+  "BgMusicUrl": "https://lf-aihub.douyinvod.com/obj/developer/card_7716815992799349504_ext/d1f019079cfd.mp3",
+  "BgmConfig": {
+    "auto_play": true,
+    "landing_behavior": "pause",
+    "bgm_ducking_volume": 0.2
+  },
+  "Button": "AI拆解万物",
+  "RecommendReasonPrefix": "拆解万物",
+  "RecommendReasonSuffix": "工业蓝图",
+  "PrimaryColor": "#081c33",
+  "ContentInfoList": [
+    {
+      "PageIndex": "pages/index/index",
+      "PageURL": "https://m.zjbyte.net/share/douyin/?token=RTNBODM4ODg2Mjc0NzZqdmM3Z2R1&share_channel=copy"
+    }
+  ]
+}
+

@@ -1,0 +1,37 @@
+.env.dev
+.tmp/
+dist/
+dist-web/
+dist-tt/
+deploy_versions/
+.temp/
+.rn_temp/
+node_modules/
+.DS_Store
+.swc
+!.vscode
+.home
+.turbo/
+.pnpm-store/
+.vibecoding/
+opencard/.cache-inputs/
+!icons/dist/
+
+# Local AI agent & CLI metadata
+.agents/
+.claude/
+.cursor/
+.trae/
+.workbuddy/
+.dycard/
+.precheck/
+
+# Local submission staging (curated copies live in docs/)
+submission_materials/
+
+# Environment & OS files
+.env
+.env.*
+!.env.example
+*.log
+Thumbs.db
